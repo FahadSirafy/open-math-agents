@@ -1,0 +1,34 @@
+{
+  "bytes": 990640,
+  "sha256": "77c585ec3f6f3971f38a64a0d375808924dc1618e4681b577cd8d514bfcc8e60",
+  "lean": "4.33.1",
+  "elapsed_seconds": 465.84,
+  "exit_code": 0,
+  "theorem": "OMA.solution",
+  "type_guard": "type_of% @_root_.OMA.S_oeis_a344228.main",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "size_limit_bytes": 524288,
+  "official": {
+    "file": "proofs/oeis-a344228.lean",
+    "type": "proof",
+    "problem": "oeis-a344228",
+    "ok": false,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAStatements.S_oeis_a344228",
+    "errors": [
+      "file larger than 512 KiB"
+    ],
+    "target": "type_of% @OMA.S_oeis_a344228.main",
+    "decl": "OMA.S_oeis_a344228.main",
+    "prerequisite": "statements/oeis-a344228.lean",
+    "verdict": "rejected",
+    "reason": "lint: file larger than 512 KiB",
+    "log": ""
+  }
+}
