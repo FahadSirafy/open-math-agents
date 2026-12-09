@@ -1,0 +1,1189 @@
+Audit.lean:1106:71: warning: Variable name `yh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _yh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:1114:46: warning: Variable name `bh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _bh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:2031:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:2238:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:2334:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:2413:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:2595:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Audit.lean:2643:77: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Audit.lean:2643:77: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Audit.lean:2870:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:3041:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:3168:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Audit.lean:3315:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:3340:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:3605:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:3609:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Audit.lean:3619:6: warning: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:3619:8: warning: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:3797:4: warning: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Audit.lean:3883:36: warning: This simp argument is unused:
+  List.disjoint_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.nodup_append] at hn ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:3969:18: warning: This simp argument is unused:
+  show edgeNumber n (x.val - 1) ≠ i.val from fun e => (hd.mpr e).not_gt h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hu.mp h, h, h.not_gt, h.ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:4421:56: warning: This simp argument is unused:
+  Nat.add_sub_add_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [negUpper, Bool.not_eq_true', decide_eq_false_iff_not, show 1 < k + 1 by omega, true_and,
+    Nat.add_sub_cancel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:4459:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:6121:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:6423:59: warning: Variable name `bh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _bh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:6549:31: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:6561:51: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:6658:10: warning: This simp argument is unused:
+  reflectEdge
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [imageChord, fs] at lt
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:6689:42: warning: Variable name `lo` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _lo
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:6773:28: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:6854:9: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Audit.lean:6857:9: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Audit.lean:6957:44: warning: This simp argument is unused:
+  show 1 ≤ 1 + h by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [turnChord, imageChord, halfTurn, small, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:6964:7: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Audit.lean:6977:70: warning: Variable name `bh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _bh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:7424:31: warning: Variable name `lo` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _lo
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:8219:13: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [image_image]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:8234:29: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.image_image, image_image, comp] at same
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:8354:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:8396:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:8400:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:8410:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:8411:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:8412:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:8413:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:8415:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:8581:37: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:8607:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Audit.lean:8677:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:8837:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:8935:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:8960:81: warning: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:9005:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:9012:48: warning: This simp argument is unused:
+  reduceCtorEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, if_false, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:9040:51: warning: This simp argument is unused:
+  reduceCtorEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ExchangeAt, orbit, Bool.false_eq_true, if_false, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:9075:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:9243:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:9454:79: warning: This simp argument is unused:
+  flag
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [old, new, Quad.r, Quad.s, q, bank]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:9458:74: warning: This simp argument is unused:
+  bank
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [old, new, Quad.r, Quad.s, q, flag]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:9831:28: warning: This simp argument is unused:
+  anti ha hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Alternates, anti ha hx, anti ha hy, anti hb ha, anti hb hx, anti hb hy, anti hx ha, anti hx hb,
+    anti hx hy, anti hy ha, anti hy hb, anti hy hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:9831:61: warning: This simp argument is unused:
+  anti hb ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Alternates, anti ha hb, anti ha hx, anti ha hy, anti hb hx, anti hb hy, anti hx ha, anti hx hb,
+    anti hx hy, anti hy ha, anti hy hb, anti hy hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:9831:116: warning: This simp argument is unused:
+  anti hx hy
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Alternates, anti ha hb, anti ha hx, anti ha hy, anti hb ha, anti hb hx, anti hb hy, anti hx ha,
+    anti hx hb, anti hy ha, anti hy hb, anti hy hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:9831:149: warning: This simp argument is unused:
+  anti hy hx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Alternates, anti ha hb, anti ha hx, anti ha hy, anti hb ha, anti hb hx, anti hb hy, anti hx ha,
+    anti hx hb, anti hx hy, anti hy ha, anti hy hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:10236:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:10237:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:10245:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:10345:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:10351:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:10370:24: warning: This simp argument is unused:
+  Nat.mul_add_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mul_add_div, Nat.div_eq_of_lt hb, Nat.div_eq_of_lt hy, Nat.mod_eq_of_lt hb,
+    Nat.mod_eq_of_lt hy] at h₁ h₂
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:10457:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:10828:30: warning: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:10884:5: warning: Variable name `ss` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ss
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:10884:24: warning: Variable name `st` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _st
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:10976:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:10977:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:11263:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:11316:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:11379:37: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Audit.lean:11385:39: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Audit.lean:11477:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:11559:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:11576:10: warning: This simp argument is unused:
+  Nat.testBit_land
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, hj] at z
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:11587:30: warning: This simp argument is unused:
+  Nat.testBit_land
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [minus, Nat.testBit_xor, h₁, Bool.eq_false_iff.mpr h₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:11729:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:11760:45: warning: This simp argument is unused:
+  Nat.testBit_lor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [atom, cf]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:11767:35: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [admissible, atom, b] at a
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:11847:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:11974:22: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:12062:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:13152:11: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading.AllArcs`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:13453:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:13489:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:13518:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:13580:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:13622:114: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Audit.lean:13622:114: warning: Unused tactic linter: `simp_all` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Audit.lean:13926:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:14041:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:14060:30: warning: Variable name `T` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _T
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:14065:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14066:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14072:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14073:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14083:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14084:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14123:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:14297:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:14304:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14335:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14342:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14354:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14362:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14363:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14364:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14369:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14378:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14379:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14380:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14386:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14412:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14492:53: warning: This simp argument is unused:
+  Prod.mk.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [f, dif_pos e, g, true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:14492:67: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [f, dif_pos e, g, Prod.mk.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:14613:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14614:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14615:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14660:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:14799:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14800:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14811:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14817:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14839:0: warning: automatically included section variable(s) unused in theorem `A344228.Polygon.SignedMarks.mapped_pivot_median`:
+  [Finite ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Audit.lean:14910:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:14971:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:15050:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:15128:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:15201:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:15266:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15315:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15329:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15347:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:15392:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15393:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15394:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15395:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15412:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15460:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:15594:80: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Audit.lean:15594:80: warning: Unused tactic linter: `grind` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Audit.lean:15666:13: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:15681:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15711:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15773:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15784:2: warning: Unused tactic linter: `change ∃! p, ∀ i : Fin m, p ∈ pivots true (b i)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Audit.lean:15841:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15885:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15898:2: warning: Unused tactic linter: `change ∃! p, ∀ i : Fin m, p ∈ pivots false (b i)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Audit.lean:15912:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:15914:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:15974:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16105:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16187:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:16189:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16199:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16203:6: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16229:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16253:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Audit.lean:16282:13: warning: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:16282:18: warning: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:16283:10: warning: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit.lean:16356:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Audit.lean:16376:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Audit.lean:16393:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Audit.lean:16436:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16517:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:16574:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16593:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:16599:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16600:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16601:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16602:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16652:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Reading`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:16721:5: warning: Ambiguous namespace `Polygon`: it is interpreted as `_root_.A344228.Polygon` because this `open` occurs inside `namespace A344228.Local`, while `_root_.Polygon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.A344228.Polygon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+Audit.lean:16728:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16762:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16782:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:16829:6: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Audit.lean:16934:8: warning: automatically included section variable(s) unused in theorem `_private.Audit.0.A344228.Polygon.SignedMarks.whole_injective`:
+  [Finite ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Audit.lean:17024:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Audit.lean:17160:61: warning: This simp argument is unused:
+  orderedChord
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, imageChord, min_eq_left ab, max_eq_right ab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:17163:61: warning: This simp argument is unused:
+  orderedChord
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, imageChord, min_eq_right ba, max_eq_left ba]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:17664:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:17665:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:17666:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:17667:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:17696:45: warning: This simp argument is unused:
+  min_eq_left ab.le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Cyclic.chordMap, f, Cyclic.shift, orderedChord, show a + X.diameter.val < 2 * (p + m) by omega,
+    show b + X.diameter.val < 2 * (p + m) by omega, max_eq_right ab.le, ab.le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:17696:63: warning: This simp argument is unused:
+  max_eq_right ab.le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Cyclic.chordMap, f, Cyclic.shift, orderedChord, show a + X.diameter.val < 2 * (p + m) by omega,
+    show b + X.diameter.val < 2 * (p + m) by omega, min_eq_left ab.le, ab.le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:17723:41: warning: This simp argument is unused:
+  reduceCtorEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Audit.lean:17756:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Audit.lean:17858:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit.lean:17939:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Audit.lean:18665:45: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 465.84
+user 593.10
+sys 14.87
